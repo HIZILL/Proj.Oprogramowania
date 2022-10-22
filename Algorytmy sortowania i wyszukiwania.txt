@@ -1,0 +1,27 @@
+T: algorytmy sortowanai i wyszukiwania
+
+algorytm wyszukiwaia: jest to algorytm rozwiązujący problem wyszukiwaniqa 
+
+rodzaje algorytmów wyszukiwania: 
+-binarny,
+-liniowy,
+-mieszanty
+
+wyszukiwanie liniowe - sprawdzamy każdy element
+
+klasyfikacja algorytmów sortowania:
+złożoność
+złożoność pamięciowa 
+złożoność obliczeniowa
+sposób działania
+stabilność
+
+sortowanie bąbelkowe - wypychanie największej liczby na koniec i tak w kółko (przechodzimy przez całą tablicę ileś razy)
+
+sortowanie przes wstawianie - sprawdzasz od początku i wstawiasz w odpowiednie miejsce
+
+sorotowanie szybkie - wyznaczamy środek i dane podizlone sortujemy (dziel  i zwyciężaj)
+
+sortowanie przez scalanie - na pół i dzielimy 
+
+sortownie przez kopcowanie - dzielimy na kopce i pyk myk

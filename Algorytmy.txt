@@ -1,0 +1,51 @@
+10.10 - sprawdzian z wszystkiego etapy oprogramowania i algorytmy 
+
+
+- wieża hanoi 
+Słowny opis algorytmy wierzy hanoi: 
+    - przenieś najmniejszą zakrętke na nastepny kołek zgodnie z ruchem wskazuwek zegara 
+    - jeśli to mozliwe wykonaj jedynie dopuszczalne przeniesienie nie dotykając najmniejszej zakrętki , aż wszystkie zakrętki znajdą się znów na jednym kołku.
+
+
+Lista kroków wysłania sms: 
+    - uruchom telefon
+    - wejdz w sms 
+    - napisz coś w sms 
+    - wyslij wiadomość
+
+
+
+
+algorytmy - przepis postepowania prowadzący do rozwiazania ustalonego problemu, okreslajac ciag czynność elementarnych, które należy w tym celu wykonać. 
+
+alogorytmika tkwi we wszystkich działów informatyki 
+Przepis okreslajacy mianem algorytmów, zaś obszar ludzkich działań, wiedzy i doświadczeń dotyczących to algorytmika. 
+
+Napisz definicje 
+- Pseudokod 
+- Drzewo algorytmu
+- schemat blokowy
+- Blok decyzyjny  schemat blokowy
+- blok operacyjny  schemat blokowy
+- blok proceduralny schemat blokowy
+- Metoda zachłanna 
+- Poszukiwanie i wyliczanie 
+- heurystyka 
+- rekurencyjne 
+
+Dobry algorytm: 
+- poprawny: algorytm powinien wracać poprawne wyniki 
+- jednoznaczność: algorytm przy okreslonych danych wejścoiwych powinien wracać takie same dane wyjsciowe
+- skończoność: dla każdego zbioru poprawnych danych wejściowych algorytm powinnien zwracać wyniki w skonczonej liczbe kroków 
+- efektywność: elgorytm powinien prowadzić do rozwiązania w jak najmniejszej ilość kroków 
+- złozoność obliczeniowa: ile zasosbów jest poczebne aby wykonać algorytm 
+
+klasyfikacja algorytmów: 
+Dziel i zwyciężaj - problem, który nalezy rozwiązać. jest dzielony na kilka mniejszych, a te znowu są dzielone aż do uzyskania problemów łatwych do rozwiązania  
+
+Metoda zachłanna - nie jest przeporwadzanie dokładnie analiza problemu, tylko wybierane jest rozwiązane, które w danym momencie wydaje się najkorzystniejsze 
+
+ZADANIE W DOMU 
+wyszukaj problemów nierozwiązywalnych z różnych tematów nie tylko informatyka 
+
+algorytmy eurystyczne 

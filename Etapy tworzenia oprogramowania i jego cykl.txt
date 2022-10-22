@@ -1,0 +1,103 @@
+CYKL ZYCIA OPROGRAMOWANIA
+Podstawowe czyność zwiazane z tworzeniem oprogramowania 
+- Okreslenie wymagań i specyfikacji 
+- Projektowanie 
+- Implementacja 
+- Testowanie - walidacja ( atestowanie ) i weryfikacja 
+- konserwacja ( pielegnacja )
+- Rób dobra dokumentację 
+
+Model liniowy cyklu życia systemu 
+
+Okreslanie wymagań i specyfikacji 
+Proces okreslania wymagań dla systemu informatycznego mozna podzielić na nastepne fazy: 
+- faza ustalania wymagań ( określania wymagań  )
+- faza specyfikacji ( tworzenie opisu wymagań )
+- faza atestacji ( walidacji )
+
+Z punktu widzenia rodzaju wymagań mozna je podzielic na: 
+wymagania funkcjonalne 
+wymagania niefunkcjonalne 
+
+Projektowanie 
+FAza projektowania systemu jest fazą, w której rozstrzygane są kwestie jak zbudowany ma być system , aby zrealizować wszystkie wymagania Okreslanie w fazach projektowania 
+
+Implementacja 
+Implementacja polega na napisaniu kodu źródłowego w oparciu o efekty 
+
+Testowanie 
+Testowanie pozwala na znalexeniu błedów natychmiast nie pozwala na wykazanie poprawność oprogramowania 
+Zagwarantowanie niezgodność oprogramowania ( niedopuszczalne do awarii systemu ) plega na: 
+unikaniu błedów we wszystkich fazach wytwarzania oprogramowania 
+wykrywaniu i usuwania błędów ( walidacji i weryfikacje ) 
+wbudowaniu w system odporność na błędy ( usterki ) zdolność dl prawidłowego kontynuowania pracy mimo wystapienia usterek w działaniu systemu. 
+
+Konserwacja
+Typowe czyność związane z konserwacją: 
+- przyjmowanie zgłoszeń o błedach i propozycji zmian w funcjonowaniu systemu 
+- oszacowanie koniecznych zmian w kodzie 
+- zaplanowanie harmonogramu wprowadzenia zmian 
+- wprowadzenie zmian 
+- przygotowanie poprawek 
+
+Cykl zycia oprogramowania 
+- Model kaskadowy 
+- Model ewolucyjny 
+- Model komponentowy
+- Model z prototypem 
+- Model spiralny 
+
+Piramoda - Projektowania ;-)
+1. Pielegnacja 
+2. Testowanie 
+3. Implementacja 
+4. Projektowanie
+5. Analizy
+6. Plan 
+
+
+
+
+ETAPY TWORZENIA OPROGRAMOWANIA 
+
+To wszelkie aspekty produkcji oprogramowania 
+
+- od analizy okreslania wymagań 
+- poprezz projektowanie wdrożenie 
+- aż do ewaluacji oprogramowania 
+
+def 1: 
+To zbiór umiejetność, pojęć procedur, które mają pomóc ludziom dobrze wykonać pracę przy twprzeniu oprogramowania 
+
+def 2: 
+To wiedza techniczna dotyczaca wszystkich faz cyklu życia oprogramowania , której celem jest uzyskanie wysokiej jakość produktu - oprogramowania 
+
+orpgramowanie 
+- łatwe w obsudze 
+- bezpieczne 
+- wydajne 
+- zajmujące mało miejsca 
+- łatwe w konstrukcji 
+- efektywne 
+- zgodne z wymaganiami uzytkownika 
+- clean code 
+- niezawodne 
+
+Projektowanie oprogramowania obejmuje 
+1. sposoby prowadzenia przedsięwzięć programistycznych 
+2. techniki planowania , szacowania kosztów , harmonogramowania i monitorowania przedwziebieć programistycznych 
+3. metody analizy i projektowania systemów 
+4. techniki zwiększania niezawodność oprogramowania 
+5. sposoby testosowania systemów i szacowania niezawodność 
+6. sposoby przygotowania dokumentacji 
+7. konserwacja oprogramowania , które powstało wiele lat temu i ciagle jest w uzyciu 
+8. metody redukcji kosztów konserwacji oprogramowania 
+
+Projektowanie oprogramowania Czy jest wazne ? 
+1. Szybka i dokładna dokumentacja produkcja wielu nowoczesnych produktów wymaga niezawodnego oprogramowania 
+
+Historia oprogramowania 
+Przeleć na wiki 
+
+Katastrofy oprogramowania 
+Przeleć w wiki 

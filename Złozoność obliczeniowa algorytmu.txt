@@ -1,0 +1,16 @@
+złozoność obliczeniowa algorytmu - to ilość zasobów komputerowycvhpotrzebnycvh do jego wykonania.
+Notacja Ο (dużego O)
+złozonośc stała 
+złozonośc stała o(1)
+złozonośc liniowa o(n)
+Złożoność logarytmiczna O(log(n))
+złozoność liniowo-logarytmiczna O(n) 
+Złożoność liniowo-logarytmiczna O(nlog(n))
+złozoność kwadratowa O(n^2)
+złozoność wykładnicza O(X^n)
+złozonośc o(n!) 
+
+
+przygotuj jeden algorytm rozwiazywalny  sprawdzasz jaka ma złozoność obliczeniową 
+https://www.samouczekprogramisty.pl/podstawy-zlozonosci-obliczeniowej/ 
+
