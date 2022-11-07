@@ -1,0 +1,37 @@
+typy danych
+
+zmienna stała  - zmienna której nie zmieniamy wartość ma określona wartoś.
+sposób definicji stałych musimy nadać jej wartość początkową i ona się nie zmienia
+
+zmienna - deklarujemy ja możemy zmienić jej wartość. I odwołujemy sie do niej po nazwie
+zmienne lokalne - Są zmiennymi które wystepują tylko w danej części kodu
+
+funkcja - może mieć argumenty i zmienne. Jest cięscią kodu która coś wykonuje
+
+typ danych - ilość bitów która jest przypisywana do danej zmiennej
+- typ: prosty
+liczby stałe
+liczby zmiennoprzecinkowe
+znaki
+typ logiczny - true, false
+int, string , long, unsigned, short , char
+byte - 1 bajt -127 127
+short - 2 bajt
+float 4 bajty
+doble - 8 bajtów
+
+
+- typ złożony
+tablice w jaki sposób deklaryjemy tablice
+
+- typ wyliczeniowy
+enum
+
+- typ rekordowy - wyglada podobnie jak objekt. Struct
+
+- union
+
+- typ referencyjny
+
+dart
+
