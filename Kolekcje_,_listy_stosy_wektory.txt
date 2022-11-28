@@ -1,0 +1,52 @@
+Dynamiczne struktury
+
+Struktura lub rekord — to złożony typ danych występujący w wielu językach programowania, grupujący logicznie powiązane ze sobą dane różnego typu w jednym obszarze pamięci.
+
+Stos (ang. stack) – liniowa struktura danych, w której dane dokładane są na wierzch stosu i z wierzchołka stosu są pobierane. Aby ściągnąć elementy stosu poniżej wierzchołka, trzeba najpierw po kolei ściągnąć to, co jest nad nimi.
+Stos jest używany w systemach komputerowych na wszystkich poziomach funkcjonowania systemów informatycznych. Stosowany jest przez procesory do chwilowego zapamiętywania rejestrów procesora, do przechowywania zmiennych lokalnych, a także w programowaniu wysokopoziomowym.
+
+Cechy stosu:
+Każdy z elementów posiada odnosinik do pozostałych elementów.
+ - dodawanie elementów
+ - usuwanie elementów
+
+
+function Stack() {
+   this.data = [];
+   this.top = 0;
+}
+
+Stack.prototype.add = function(element){
+	this.data[this.top++] = element;
+}
+Stack.prototype.remove = function(){
+	return this.data[--this.top];
+}
+
+Stack.prototype.view = function(){
+	return this.data[this.top-1];
+}
+
+Stack.prototype.size = function(){
+	return this.top;
+}
+
+Stack.prototype.reset = function(){
+	this.top = 0;
+	this.data.length = 0;
+}
+
+Stack.prototype.isEmpty = function(){
+	return this.top == 0;
+}
+
+zrób stack w js
+
+https://www.youtube.com/watch?v=wtynhUwS5hI
+
+
+Struktury danych w nastepnym tygodniu dokańczamy. Przygotuj się na 2 prezentacje z darta i stack z js
+
+
+Sprawdzian z video i audio
+- formaty, przechodzenie analogowy i cyfrowy ,wielkość, przepływność, składowa co to jest, wielkość zwiazane z dźwiękiem, strone o efektach z audocity,
